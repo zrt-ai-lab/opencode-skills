@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "defaults": {
+    "mode": "wechat",
+    "truth": "factual",
+    "switches": {
+      "opinion": "sharp",
+      "density": "standard",
+      "personal_voice": "verified",
+      "analogy": "light"
+    }
+  },
+  "switch_options": {
+    "truth": ["factual", "fiction", "hybrid"],
+    "opinion": ["sharp", "restrained"],
+    "density": ["compact", "standard", "deep"],
+    "personal_voice": ["verified", "off", "fictional"],
+    "analogy": ["off", "light"]
+  },
+  "modes": {
+    "technical": {
+      "label": "技术文章",
+      "defaults": {
+        "truth": "factual",
+        "opinion": "sharp",
+        "density": "deep",
+        "personal_voice": "verified",
+        "analogy": "light"
+      },
+      "material": {
+        "long_form_han": 1200,
+        "minimum_items": 5
+      },
+      "lint": {
+        "heading_policy": "literal",
+        "paragraph_max_han": 220,
+        "short_paragraph_run": 4,
+        "one_sentence_ratio": 0.75,
+        "conjunctions_per_1000": 8,
+        "soft_markers_per_1000": 5,
+        "min_sentences_for_rhythm": 12,
+        "min_sentence_cv": 0.34,
+        "warn_abstract_ending": true
+      }
+    },
+    "wechat": {
+      "label": "微信公众号",
+      "defaults": {
+        "truth": "factual",
+        "opinion": "sharp",
+        "density": "standard",
+        "personal_voice": "verified",
+        "analogy": "light"
+      },
+      "material": {
+        "long_form_han": 1200,
+        "minimum_items": 5
+      },
+      "lint": {
+        "heading_policy": "literal",
+        "paragraph_max_han": 180,
+        "short_paragraph_run": 4,
+        "one_sentence_ratio": 0.75,
+        "conjunctions_per_1000": 8,
+        "soft_markers_per_1000": 5,
+        "min_sentences_for_rhythm": 12,
+        "min_sentence_cv": 0.36,
+        "warn_abstract_ending": true
+      }
+    },
+    "book": {
+      "label": "书稿章节",
+      "defaults": {
+        "truth": "hybrid",
+        "opinion": "restrained",
+        "density": "deep",
+        "personal_voice": "verified",
+        "analogy": "light"
+      },
+      "material": {
+        "long_form_han": 1500,
+        "minimum_items": 5
+      },
+      "lint": {
+        "heading_policy": "expressive",
+        "paragraph_max_han": 320,
+        "short_paragraph_run": 5,
+        "one_sentence_ratio": 0.8,
+        "conjunctions_per_1000": 9,
+        "soft_markers_per_1000": 6,
+        "min_sentences_for_rhythm": 14,
+        "min_sentence_cv": 0.3,
+        "warn_abstract_ending": false
+      }
+    },
+    "moments": {
+      "label": "朋友圈",
+      "defaults": {
+        "truth": "factual",
+        "opinion": "sharp",
+        "density": "compact",
+        "personal_voice": "verified",
+        "analogy": "off"
+      },
+      "material": {
+        "long_form_han": 500,
+        "minimum_items": 1
+      },
+      "lint": {
+        "heading_policy": "none",
+        "paragraph_max_han": 160,
+        "short_paragraph_run": 5,
+        "one_sentence_ratio": 1.0,
+        "conjunctions_per_1000": 10,
+        "soft_markers_per_1000": 6,
+        "min_sentences_for_rhythm": 20,
+        "min_sentence_cv": 0.0,
+        "warn_abstract_ending": true
+      }
+    },
+    "general": {
+      "label": "通用中文长文",
+      "defaults": {
+        "truth": "factual",
+        "opinion": "sharp",
+        "density": "standard",
+        "personal_voice": "verified",
+        "analogy": "light"
+      },
+      "material": {
+        "long_form_han": 1200,
+        "minimum_items": 5
+      },
+      "lint": {
+        "heading_policy": "expressive",
+        "paragraph_max_han": 240,
+        "short_paragraph_run": 4,
+        "one_sentence_ratio": 0.75,
+        "conjunctions_per_1000": 8,
+        "soft_markers_per_1000": 5,
+        "min_sentences_for_rhythm": 12,
+        "min_sentence_cv": 0.34,
+        "warn_abstract_ending": true
+      }
+    }
+  },
+  "lexicon": {
+    "blocking_phrases": [
+      "事情是这样的",
+      "故事是这样的",
+      "让我们来看看",
+      "接下来让我们",
+      "综上所述"
+    ],
+    "warning_phrases": [
+      "说实话",
+      "老实说",
+      "怎么说呢",
+      "值得注意的是",
+      "需要指出的是",
+      "不难发现",
+      "总的来说",
+      "换句话说",
+      "这意味着什么",
+      "说白了"
+    ],
+    "business_jargon": [
+      "赋能",
+      "抓手",
+      "底层逻辑",
+      "顶层设计",
+      "认知跃迁",
+      "价值闭环",
+      "能力沉淀",
+      "降本增效",
+      "全链路",
+      "组合拳",
+      "打开想象空间"
+    ],
+    "soft_markers": [
+      "真正重要的是",
+      "本质上",
+      "更深层次",
+      "归根结底",
+      "核心是",
+      "关键在于",
+      "这意味着"
+    ],
+    "metaphor_heading_terms": [
+      "房卡",
+      "包裹",
+      "取件单",
+      "撕了",
+      "桥梁",
+      "钥匙",
+      "引擎",
+      "浪潮",
+      "灯塔",
+      "战场"
+    ],
+    "conjunctions": [
+      "因为",
+      "所以",
+      "但是",
+      "然而",
+      "同时",
+      "此外",
+      "而且",
+      "并且",
+      "因此",
+      "不仅"
+    ],
+    "paragraph_openers": [
+      "其实",
+      "不过",
+      "当然",
+      "所以",
+      "但是",
+      "后来",
+      "当时",
+      "很多人",
+      "问题是",
+      "更重要的是",
+      "说到这里"
+    ]
+  }
+}
