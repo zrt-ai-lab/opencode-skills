@@ -1,6 +1,6 @@
 # OpenCode Skills
 
-OpenCode / OpenClaw 技能集合，扩展 AI Agent 的专业能力。30 个 Skill，覆盖内容创作、自动发布、视频剪辑、飞书集成、开发工具、Agent 调度六大方向。
+OpenCode / OpenClaw 技能集合，扩展 AI Agent 的专业能力。31 个 Skill，覆盖内容创作、自动发布、视频剪辑、飞书集成、开发工具、Agent 调度六大方向。
 
 ## 技能总览
 
@@ -18,6 +18,7 @@ OpenCode / OpenClaw 技能集合，扩展 AI Agent 的专业能力。30 个 Skil
 | [auto-redbook](./auto-redbook/) | 小红书笔记创作 | Markdown→精美图片卡片渲染（8套主题），自动排版封面+正文卡片，支持一键发布 | 🔑 小红书Cookie |
 | [searchnews](./searchnews/) | AI新闻搜索整理 | Ralph Loop地毯式搜索，10大分类100+标签筛选，日报生成+视频制作全流程 | 无 |
 | [deep-research](./deep-research/) | 深度调研 | 多轮搜索+信息整合+结构化报告生成，适合技术选型和行业分析 | 无 |
+| [zlab-writer](./zlab-writer/) | ZLab 定制中文写作 | 技术文章、公众号、书稿、朋友圈多场景写作与质检；材料门槛、事实/虚构分流、观点与去 AI 味可配置 | 无 |
 
 ### 📱 自动发布
 
@@ -86,7 +87,7 @@ OpenCode / OpenClaw 技能集合，扩展 AI Agent 的专业能力。30 个 Skil
 | **feishu-chat-history** | 应用配置 | 飞书应用凭据（`appId` / `appSecret`） |
 | **feishu-cron-reminder** | 应用配置 | 飞书应用凭据（同上） + OpenClaw cron |
 
-其余19个skill无需配置，开箱即用（build-project-docs 仅需系统已安装 git）。
+其余20个skill无需配置，开箱即用（build-project-docs 仅需系统已安装 git；zlab-writer 自带可选写作配置）。
 
 ## 仓库路径
 
