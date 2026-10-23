@@ -1,6 +1,6 @@
 # OpenCode Skills
 
-OpenCode / OpenClaw 技能集合，扩展 AI Agent 的专业能力。30 个 Skill，覆盖内容创作、自动发布、视频剪辑、飞书集成、开发工具、Agent 调度六大方向。
+OpenCode / OpenClaw 技能集合，扩展 AI Agent 的专业能力。31 个 Skill，覆盖内容创作、自动发布、视频剪辑、飞书集成、开发工具、Agent 调度六大方向。
 
 ## 技能总览
 
@@ -59,6 +59,7 @@ OpenCode / OpenClaw 技能集合，扩展 AI Agent 的专业能力。30 个 Skil
 | [skill-creator](./skill-creator/) | Skill开发指南 | 标准化Skill开发模板、目录规范、最佳实践 | 无 |
 | [skill-scanner](./skill-scanner/) | Skill安全扫描 | 检测凭证、私钥、危险命令、外联下载、混淆代码和宿主敏感目录访问 | 无 |
 | [build-project-docs](./build-project-docs/) | 项目文档体系构建 | 分层式LLM友好文档生成。已有项目8阶段（探查→分类→索引→基础模块→业务模块→配置→变更日志→验证），新项目5阶段（PRD解析→架构→拆解→开发指南→模块文档） | 需要 git |
+| [dockerfile-generator](./dockerfile-generator/) | Dockerfile 生成 | 自动检测 15 种语言与框架，生成多阶段 Dockerfile、.dockerignore 和可选 compose.yaml，支持 monorepo、配置覆盖与漂移检查 | ⚙️ Python 3.10+ |
 
 ### 🤖 Agent 调度
 
@@ -86,7 +87,7 @@ OpenCode / OpenClaw 技能集合，扩展 AI Agent 的专业能力。30 个 Skil
 | **feishu-chat-history** | 应用配置 | 飞书应用凭据（`appId` / `appSecret`） |
 | **feishu-cron-reminder** | 应用配置 | 飞书应用凭据（同上） + OpenClaw cron |
 
-其余19个skill无需配置，开箱即用（build-project-docs 仅需系统已安装 git）。
+其余20个skill无需配置，开箱即用（build-project-docs 仅需系统已安装 git，dockerfile-generator 需要 Python 依赖）。
 
 ## 仓库路径
 
@@ -104,7 +105,8 @@ OpenCode / OpenClaw 技能集合，扩展 AI Agent 的专业能力。30 个 Skil
 
 | 依赖 | 涉及Skill | 安装方式 |
 |------|----------|---------|
-| **Python 3.10+** | image-service, video-creator, csv-data-summarizer, auto-*, smart-query, uni-agent, video-stickfigure, video-subtitle-remover | 系统自带或 `brew install python` |
+| **Python 3.10+** | image-service, video-creator, csv-data-summarizer, auto-*, smart-query, uni-agent, video-stickfigure, video-subtitle-remover, dockerfile-generator | 系统自带或 `brew install python` |
+| **click + PyYAML + Jinja2** | dockerfile-generator | `pip install -r dockerfile-generator/requirements.txt` |
 | **Node.js 16+** | feishu-doc, feishu-chat-history | 系统自带或 `brew install node` |
 | **ffmpeg** | video-creator, videocut-*, video-subtitle-remover | `brew install ffmpeg` |
 | **Playwright** | auto-douyin, auto-redbook, auto-weixin-video | `pip install playwright && playwright install chromium` |
