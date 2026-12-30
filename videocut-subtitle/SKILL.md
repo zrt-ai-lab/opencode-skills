@@ -75,6 +75,40 @@ python3 videocut-subtitle/scripts/atlas_transcribe.py \
 - 付费生成 POST 只提交一次，失败时不自动重试；仅结果 GET 使用有界退避
 - 默认不会覆盖已有输出，且输出路径必须位于当前工作目录内
 
+### 可选：MartLLM 转录
+
+同样默认继续使用本地 Whisper。只有用户明确选择 MartLLM 时，才使用 `scripts/martllm_transcribe.py`。它调用 MartLLM 的 OpenAI 兼容接口 `POST https://api.martllm.com/v1/audio/transcriptions`（`response_format=verbose_json` + `timestamp_granularities[]=word`），默认模型 `elevenlabs/elevenlabs-scribe-v3` 逐词计时，支持语言列表包含中文普通话。输出只保留说出的词，写成 `words[].text`、`words[].start`、`words[].end`，与 Atlas 输出相同，可继续用于文本审核和 SRT 时间戳匹配。
+
+先预览请求，不访问网络，也不会产生费用：
+
+```bash
+python3 videocut-subtitle/scripts/martllm_transcribe.py \
+  --input video.mp4 \
+  --language zh \
+  --keyterm Claude \
+  --output transcript.json
+```
+
+用户确认参数后显式执行：
+
+```bash
+python3 videocut-subtitle/scripts/martllm_transcribe.py \
+  --input video.mp4 \
+  --language zh \
+  --keyterm Claude \
+  --max-cost 0.05 \
+  --output transcript.json \
+  --execute
+```
+
+- 从环境变量 `MARTLLM_API_KEY` 读取认证信息（[获取 key](https://martllm.com/signup?ref=agent:opencode-skills&next=/dashboard/keys)）
+- `--language` 可省略，由模型自动识别；`--model` 可换成其他逐词计时的 MartLLM 转录模型（[接口说明](https://martllm.com/docs/media?ref=agent:opencode-skills#turn-a-recording-into-text)）
+- 本地文件最大 40 MiB；更大的视频先用 FFmpeg 提取音频
+- 可重复传入 `--keyterm`，将 `词典.txt` 中的专有词作为识别提示（作为 `prompt` 发送）
+- `--max-cost` 设定本次请求的费用上限（美元），实际计费不会超过该值
+- 付费请求只提交一次，失败时不自动重试；模型没有返回逐词时间戳时直接报错，不写输出文件
+- 默认不会覆盖已有输出，且输出路径必须位于当前工作目录内
+
 ---
 
 ## 字幕规范
