@@ -1,6 +1,6 @@
 # OpenCode Skills
 
-OpenCode / OpenClaw 技能集合，扩展 AI Agent 的专业能力。30 个 Skill，覆盖内容创作、自动发布、视频剪辑、飞书集成、开发工具、Agent 调度六大方向。
+OpenCode / OpenClaw 技能集合，扩展 AI Agent 的专业能力。31 个 Skill，覆盖内容创作、自动发布、视频剪辑、飞书集成、开发工具、Agent 调度六大方向。
 
 ## 技能总览
 
@@ -66,6 +66,7 @@ OpenCode / OpenClaw 技能集合，扩展 AI Agent 的专业能力。30 个 Skil
 
 | Skill | 用途 | 说明 | 配置 |
 |-------|------|------|------|
+| [headless-orchestrator](./headless-orchestrator/) | 无头Agent批量调度 | 由一个高能力模型负责规划、审查和纠偏，调度 opencode、Codex CLI、Command Code 等低成本 agent 在后台执行长时间批量任务。含断点续跑、原子锁、卡死检测、费用统计和误用个人 API 的防护 | 无 |
 | [uni-agent](./uni-agent/) | 统一Agent调度 | 一套API调用所有Agent协议（ANP/MCP/A2A/AITP），跨协议适配 | ⚙️ agents.yaml |
 
 ---
@@ -88,7 +89,7 @@ OpenCode / OpenClaw 技能集合，扩展 AI Agent 的专业能力。30 个 Skil
 | **feishu-chat-history** | 应用配置 | 飞书应用凭据（`appId` / `appSecret`） |
 | **feishu-cron-reminder** | 应用配置 | 飞书应用凭据（同上） + OpenClaw cron |
 
-其余21个skill无需配置，开箱即用（build-project-docs 仅需系统已安装 git；zlab-writer 自带可选写作配置）。
+其余22个skill无需配置，开箱即用（build-project-docs 仅需系统已安装 git；zlab-writer 自带可选写作配置）。
 
 ## 仓库路径
 
