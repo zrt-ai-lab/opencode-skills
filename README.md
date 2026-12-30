@@ -1,6 +1,6 @@
 # OpenCode Skills
 
-OpenCode / OpenClaw 技能集合，扩展 AI Agent 的专业能力。31 个 Skill，覆盖内容创作、自动发布、视频剪辑、飞书集成、开发工具、Agent 调度六大方向。
+OpenCode / OpenClaw 技能集合，扩展 AI Agent 的专业能力。30 个 Skill，覆盖内容创作、自动发布、视频剪辑、飞书集成、开发工具、Agent 调度六大方向。
 
 ## 技能总览
 
@@ -56,6 +56,7 @@ OpenCode / OpenClaw 技能集合，扩展 AI Agent 的专业能力。31 个 Skil
 | [smart-query](./smart-query/) | 数据库智能查询 | 自然语言→SQL，支持SSH隧道连接线上数据库，表结构探索 | ⚙️ SSH + 数据库连接 |
 | [csv-data-summarizer](./csv-data-summarizer/) | CSV数据分析 | pandas驱动的数据统计、可视化图表、分析报告生成 | 无 |
 | [log-analyzer](./log-analyzer/) | 日志智能分析 | 自动识别日志类型（Java/MySQL/Nginx/Trace/告警），实体提取，根因定位。支持100M+大文件 | 无 |
+| [agent-ops-logging](./agent-ops-logging/) | Agent可读运维日志接入 | 为任意后端服务接入结构化日志，用 request_id 串联入站 API、业务日志、审计和出站外部调用，含局部脱敏、字段契约、迁移手册和验收清单 | 无 |
 | [mcp-builder](./mcp-builder/) | MCP Server开发 | 快速构建Model Context Protocol服务，支持Python(FastMCP)和Node/TypeScript | 无 |
 | [skill-creator](./skill-creator/) | Skill开发指南 | 标准化Skill开发模板、目录规范、最佳实践 | 无 |
 | [skill-scanner](./skill-scanner/) | Skill安全扫描 | 检测凭证、私钥、危险命令、外联下载、混淆代码和宿主敏感目录访问 | 无 |
@@ -87,7 +88,7 @@ OpenCode / OpenClaw 技能集合，扩展 AI Agent 的专业能力。31 个 Skil
 | **feishu-chat-history** | 应用配置 | 飞书应用凭据（`appId` / `appSecret`） |
 | **feishu-cron-reminder** | 应用配置 | 飞书应用凭据（同上） + OpenClaw cron |
 
-其余20个skill无需配置，开箱即用（build-project-docs 仅需系统已安装 git；zlab-writer 自带可选写作配置）。
+其余21个skill无需配置，开箱即用（build-project-docs 仅需系统已安装 git；zlab-writer 自带可选写作配置）。
 
 ## 仓库路径
 
